@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="709" height="1012" viewBox="0 0 709 1012" fill="none">
+  <rect width="709" height="1012" fill="#190E0C"/>
+  <g stroke="#F8EEE8" stroke-opacity="0.07" stroke-width="1">
+    <line x1="64" y1="0" x2="64" y2="1012"/>
+    <line x1="645" y1="0" x2="645" y2="1012"/>
+    <line x1="0" y1="120" x2="709" y2="120"/>
+    <line x1="0" y1="310" x2="709" y2="310"/>
+    <line x1="0" y1="940" x2="709" y2="940"/>
+  </g>
+  <rect x="64" y="62" width="230" height="36" rx="18" fill="#FF5400"/>
+  <text x="179" y="86" fill="#190E0C" font-family="monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1.5">WEB3-06 // HUB</text>
+  <text x="64" y="210" fill="#F8EEE8" font-family="Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-1">ETHMUMBAI MAXI</text>
+  <text x="64" y="258" fill="#FF5400" font-family="monospace" font-size="20" font-weight="700" letter-spacing="2">PARALLAX HUB & BUS PASS</text>
+  <text x="64" y="294" fill="#F8EEE8" fill-opacity="0.6" font-family="monospace" font-size="15" letter-spacing="2">SYSTEM ARCHITECTURE PIPELINE</text>
+  
+  <rect x="64" y="350" width="581" height="68" rx="14" fill="none" stroke="#F8EEE8" stroke-opacity="0.24" stroke-width="2"/>
+  <circle cx="104" cy="384" r="8" fill="#FF5400"/>
+  <text x="132" y="391" fill="#F8EEE8" font-family="monospace" font-size="22" font-weight="700" letter-spacing="2">01 / PARALLAX SKYLINE</text>
+  <text x="615" y="391" fill="#FF5400" font-family="monospace" font-size="20" text-anchor="end">-&gt;</text>
+  <rect x="64" y="446" width="581" height="68" rx="14" fill="none" stroke="#F8EEE8" stroke-opacity="0.24" stroke-width="2"/>
+  <circle cx="104" cy="480" r="8" fill="#FF5400"/>
+  <text x="132" y="487" fill="#F8EEE8" font-family="monospace" font-size="22" font-weight="700" letter-spacing="2">02 / WALLET + X AUTH</text>
+  <text x="615" y="487" fill="#FF5400" font-family="monospace" font-size="20" text-anchor="end">-&gt;</text>
+  <rect x="64" y="542" width="581" height="68" rx="14" fill="none" stroke="#F8EEE8" stroke-opacity="0.24" stroke-width="2"/>
+  <circle cx="104" cy="576" r="8" fill="#FF5400"/>
+  <text x="132" y="583" fill="#F8EEE8" font-family="monospace" font-size="22" font-weight="700" letter-spacing="2">03 / MAXI SCOREBOARD</text>
+  <text x="615" y="583" fill="#FF5400" font-family="monospace" font-size="20" text-anchor="end">-&gt;</text>
+  <rect x="64" y="638" width="581" height="68" rx="14" fill="none" stroke="#F8EEE8" stroke-opacity="0.24" stroke-width="2"/>
+  <circle cx="104" cy="672" r="8" fill="#FF5400"/>
+  <text x="132" y="679" fill="#F8EEE8" font-family="monospace" font-size="22" font-weight="700" letter-spacing="2">04 / TICKET MINT</text>
+  <text x="615" y="679" fill="#FF5400" font-family="monospace" font-size="20" text-anchor="end">-&gt;</text>
+  
+  <text x="64" y="770" fill="#F8EEE8" fill-opacity="0.6" font-family="monospace" font-size="16" letter-spacing="2">FRONT</text>
+  <text x="645" y="770" fill="#F8EEE8" font-family="monospace" font-size="18" font-weight="700" text-anchor="end">REACT + VITE</text>
+  <line x1="64" y1="786" x2="645" y2="786" stroke="#F8EEE8" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="64" y="824" fill="#F8EEE8" fill-opacity="0.6" font-family="monospace" font-size="16" letter-spacing="2">API</text>
+  <text x="645" y="824" fill="#F8EEE8" font-family="monospace" font-size="18" font-weight="700" text-anchor="end">TWITTER V2</text>
+  <line x1="64" y1="840" x2="645" y2="840" stroke="#F8EEE8" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="64" y="878" fill="#F8EEE8" fill-opacity="0.6" font-family="monospace" font-size="16" letter-spacing="2">THEME</text>
+  <text x="645" y="878" fill="#F8EEE8" font-family="monospace" font-size="18" font-weight="700" text-anchor="end">BEST BUS PASS</text>
+  <line x1="64" y1="894" x2="645" y2="894" stroke="#F8EEE8" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="64" y="976" fill="#F8EEE8" fill-opacity="0.7" font-family="monospace" font-size="16">github.com/lohit-40/ethmumbai</text>
+  <text x="645" y="976" fill="#FF5400" font-family="monospace" font-size="16" font-weight="700" text-anchor="end">CASE STUDY -&gt;</text>
+</svg>

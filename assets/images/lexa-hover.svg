@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="709" height="1012" viewBox="0 0 709 1012" fill="none">
+  <rect width="709" height="1012" fill="#0F1B17"/>
+  <g stroke="#FDF8F5" stroke-opacity="0.07" stroke-width="1">
+    <line x1="64" y1="0" x2="64" y2="1012"/>
+    <line x1="645" y1="0" x2="645" y2="1012"/>
+    <line x1="0" y1="120" x2="709" y2="120"/>
+    <line x1="0" y1="310" x2="709" y2="310"/>
+    <line x1="0" y1="940" x2="709" y2="940"/>
+  </g>
+  <rect x="64" y="62" width="230" height="36" rx="18" fill="#FF5400"/>
+  <text x="179" y="86" fill="#0F1B17" font-family="monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1.5">AI-03 // WORKSPACE</text>
+  <text x="64" y="210" fill="#FDF8F5" font-family="Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-1">LEXA AI</text>
+  <text x="64" y="258" fill="#FF5400" font-family="monospace" font-size="20" font-weight="700" letter-spacing="2">LEGAL EXPERT ASSISTANT</text>
+  <text x="64" y="294" fill="#FDF8F5" fill-opacity="0.6" font-family="monospace" font-size="15" letter-spacing="2">SYSTEM ARCHITECTURE PIPELINE</text>
+  
+  <rect x="64" y="350" width="581" height="68" rx="14" fill="none" stroke="#FDF8F5" stroke-opacity="0.24" stroke-width="2"/>
+  <circle cx="104" cy="384" r="8" fill="#FF5400"/>
+  <text x="132" y="391" fill="#FDF8F5" font-family="monospace" font-size="22" font-weight="700" letter-spacing="2">01 / DRIVE IMPORT</text>
+  <text x="615" y="391" fill="#FF5400" font-family="monospace" font-size="20" text-anchor="end">-&gt;</text>
+  <rect x="64" y="446" width="581" height="68" rx="14" fill="none" stroke="#FDF8F5" stroke-opacity="0.24" stroke-width="2"/>
+  <circle cx="104" cy="480" r="8" fill="#FF5400"/>
+  <text x="132" y="487" fill="#FDF8F5" font-family="monospace" font-size="22" font-weight="700" letter-spacing="2">02 / RISK ANALYZER</text>
+  <text x="615" y="487" fill="#FF5400" font-family="monospace" font-size="20" text-anchor="end">-&gt;</text>
+  <rect x="64" y="542" width="581" height="68" rx="14" fill="none" stroke="#FDF8F5" stroke-opacity="0.24" stroke-width="2"/>
+  <circle cx="104" cy="576" r="8" fill="#FF5400"/>
+  <text x="132" y="583" fill="#FDF8F5" font-family="monospace" font-size="22" font-weight="700" letter-spacing="2">03 / PLAIN-TEXT TRANSLATE</text>
+  <text x="615" y="583" fill="#FF5400" font-family="monospace" font-size="20" text-anchor="end">-&gt;</text>
+  <rect x="64" y="638" width="581" height="68" rx="14" fill="none" stroke="#FDF8F5" stroke-opacity="0.24" stroke-width="2"/>
+  <circle cx="104" cy="672" r="8" fill="#FF5400"/>
+  <text x="132" y="679" fill="#FDF8F5" font-family="monospace" font-size="22" font-weight="700" letter-spacing="2">04 / DOCS + MEET</text>
+  <text x="615" y="679" fill="#FF5400" font-family="monospace" font-size="20" text-anchor="end">-&gt;</text>
+  
+  <text x="64" y="770" fill="#FDF8F5" fill-opacity="0.6" font-family="monospace" font-size="16" letter-spacing="2">TYPE</text>
+  <text x="645" y="770" fill="#FDF8F5" font-family="monospace" font-size="18" font-weight="700" text-anchor="end">STRICT TYPESCRIPT</text>
+  <line x1="64" y1="786" x2="645" y2="786" stroke="#FDF8F5" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="64" y="824" fill="#FDF8F5" fill-opacity="0.6" font-family="monospace" font-size="16" letter-spacing="2">SUITE</text>
+  <text x="645" y="824" fill="#FDF8F5" font-family="monospace" font-size="18" font-weight="700" text-anchor="end">GOOGLE WORKSPACE</text>
+  <line x1="64" y1="840" x2="645" y2="840" stroke="#FDF8F5" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="64" y="878" fill="#FDF8F5" fill-opacity="0.6" font-family="monospace" font-size="16" letter-spacing="2">SCORE</text>
+  <text x="645" y="878" fill="#FDF8F5" font-family="monospace" font-size="18" font-weight="700" text-anchor="end">100% EVAL</text>
+  <line x1="64" y1="894" x2="645" y2="894" stroke="#FDF8F5" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="64" y="976" fill="#FDF8F5" fill-opacity="0.7" font-family="monospace" font-size="16">github.com/lohit-40/legal-ease-ai</text>
+  <text x="645" y="976" fill="#FF5400" font-family="monospace" font-size="16" font-weight="700" text-anchor="end">CASE STUDY -&gt;</text>
+</svg>
