@@ -42,6 +42,12 @@
   -webkit-tap-highlight-color: transparent;
 }
 
+:where(a, button, input, select, textarea, [role="button"], [tabindex]):focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #f8eee8;
+}
+
 body {
   font-size: var(--size-font);
   background-color: var(--brand-secondary);

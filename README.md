@@ -1,4 +1,4 @@
-# Lohit Mishra (`lohit-40`) — Portfolio
+# Sourav Ranjan Jena — Portfolio
 
 Interactive boutique-studio developer portfolio built with pure HTML/CSS, GSAP 3.15 (`SplitText`, `ScrollTrigger`, `DrawSVGPlugin`, `CustomEase`), and Lenis smooth scrolling, showcasing real open-source Web3, Zero-Knowledge, Autonomous AI Agent, and Full-Stack projects from [`github.com/lohit-40`](https://github.com/lohit-40).
 

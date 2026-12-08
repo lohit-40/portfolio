@@ -110,9 +110,8 @@
     });
 
     if (logoSvg) {
-      const paths = Array.from(logoSvg.querySelectorAll("path"));
-      const ribbon = paths[0];
-      const glyphs = paths.slice(1);
+      const ribbon = logoSvg.querySelector(".loader-ribbon");
+      const glyphs = Array.from(logoSvg.querySelectorAll("[data-loader-glyph]"));
       if (ribbon) {
         ribbon.style.strokeLinecap = "round";
         ribbon.style.strokeLinejoin = "round";
@@ -1404,7 +1403,7 @@
     const projects = window.PORTFOLIO_DATA.projects;
     const p = projects.find((item) => item.slug === slug) || projects[0];
 
-    document.title = `${p.name} — Lohit Mishra`;
+    document.title = `${p.name} — Sourav Ranjan Jena`;
     const coverEl = document.querySelector("[data-case-cover]");
     const titleEl = document.querySelector("[data-case-title]");
     const catEl = document.querySelector("[data-case-category]");
