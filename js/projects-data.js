@@ -1,7 +1,7 @@
 window.PORTFOLIO_DATA = {
   owner: {
-    brand: "LOHIT-40",
-    name: "Lohit Mishra",
+    brand: "SOURAV-40",
+    name: "Sourav Ranjan Jena",
     role: "Web3, Zero-Knowledge & AI Engineer",
     location: "Bhubaneswar / Mumbai, India",
     availability: "IST (UTC+5:30) · Open to Build",
