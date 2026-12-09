@@ -3,7 +3,7 @@ window.PORTFOLIO_DATA = {
     brand: "LOHIT-40",
     name: "Lohit Mishra",
     role: "Web3, Zero-Knowledge & AI Engineer",
-    location: "Bhubaneswar / Mumbai, India",
+    location: "Bhubaneswar, India",
     availability: "IST (UTC+5:30) · Open to Build",
     email: "lohitmishra25@gmail.com",
     github: "https://github.com/lohit-40",

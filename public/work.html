@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Work — Lohit Mishra (lohit-40)</title>
+  <meta name="description" content="Complete index of shipped Web3, zero-knowledge, security, and autonomous AI projects by Lohit Mishra (lohit-40)." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2305070a'/%3E%3Ccircle cx='16' cy='17' r='8' fill='%23e0231c'/%3E%3Crect x='4' y='8' width='24' height='2.6' fill='%23dfe7e0'/%3E%3Crect x='7' y='13' width='18' height='2' fill='%23dfe7e0'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="landing-pages/secret-pathways-assets/fonts.css" />
+  <link rel="stylesheet" href="css/kage-subpages.css" />
+</head>
+<body>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 44 44" fill="none" aria-hidden="true">
+        <circle cx="22" cy="25" r="8.6" fill="#e0231c" fill-opacity=".9"/>
+        <path d="M5 13h34M9 18.4h26M22 8.5v27" stroke="#dfe7e0" stroke-width="1.5"/>
+        <path d="M14 35.5h16" stroke="#dfe7e0" stroke-width="1.2" stroke-opacity=".6"/>
+      </svg>
+      <span class="brand-tx"><b>LOHIT-40</b><i>WEB3 · ZK · AI ENGINEER</i></span>
+    </a>
+    <nav class="nav-links" id="navlinks">
+      <a class="nav-link" href="/"><span>Scene</span><span class="alt">舞台</span></a>
+      <a class="nav-link on" href="/work.html"><span>All Work</span><span class="alt">作品集</span></a>
+      <a class="nav-link" href="/about.html"><span>About</span><span class="alt">経歴</span></a>
+      <a class="nav-link" href="https://github.com/lohit-40" target="_blank" rel="noreferrer"><span>GitHub ↗</span><span class="alt">開発 ↗</span></a>
+    </nav>
+    <button class="nav-burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+  </header>
+
+  <main class="wrap">
+    <div class="eyebrow"><span class="dot"></span> Project Archive · 34+ Public Repositories</div>
+    <h1 class="display">Selected Engineering<br />Builds</h1>
+    <p class="lead">Production systems built across zero-knowledge cryptography (Midnight Network), smart contract security (Soroban / Solana / EVM), autonomous x402 agents, and full-stack TypeScript.</p>
+
+    <div class="filters" id="filters" role="tablist" aria-label="Filter projects">
+      <button type="button" class="filter-btn is-active" data-filter="all">All (8)</button>
+      <button type="button" class="filter-btn" data-filter="web3">Web3 &amp; ZK</button>
+      <button type="button" class="filter-btn" data-filter="ai">AI &amp; Agents</button>
+      <button type="button" class="filter-btn" data-filter="fullstack">Mobile / Stack</button>
+    </div>
+
+    <div class="work-grid" id="work-grid"></div>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-base">
+      <span>© 2026 Lohit Mishra — lohit-40</span>
+      <div class="foot-links">
+        <a href="/">Back to 3D Scene</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/lohit-40" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a href="mailto:lohitmishra25@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/projects-data.js"></script>
+  <script>
+    (function () {
+      const nav = document.getElementById("nav");
+      const burger = document.getElementById("burger");
+      burger.addEventListener("click", () => nav.classList.toggle("menu-open"));
+
+      const grid = document.getElementById("work-grid");
+      const projects = window.PORTFOLIO_DATA?.projects || [];
+
+      function render(filter) {
+        const list = filter === "all" ? projects : projects.filter((p) => p.filterGroup === filter);
+        grid.innerHTML = list
+          .map(
+            (p, idx) => `
+          <article class="work-card">
+            <a class="work-card__media" href="/project.html?slug=${encodeURIComponent(p.slug)}">
+              <img src="${p.img}" alt="${p.name}" loading="lazy" />
+            </a>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <b>${String(idx + 1).padStart(2, "0")} · ${p.year}</b>
+                <span>${p.category}</span>
+              </div>
+              <h2 class="work-card__title"><a href="/project.html?slug=${encodeURIComponent(p.slug)}">${p.name}</a></h2>
+              <p class="work-card__desc">${p.summary}</p>
+              <div class="tags">${(p.stack || []).map((t) => `<span class="tag">${t}</span>`).join("")}</div>
+              <div class="work-card__foot">
+                <a href="/project.html?slug=${encodeURIComponent(p.slug)}">Case Study →</a>
+                ${p.liveUrl ? `<a href="${p.liveUrl}" target="_blank" rel="noreferrer">Live App ↗</a>` : ""}
+                <a href="${p.repoUrl}" target="_blank" rel="noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>`
+          )
+          .join("");
+      }
+
+      document.getElementById("filters").addEventListener("click", (e) => {
+        const btn = e.target.closest(".filter-btn");
+        if (!btn) return;
+        document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        render(btn.dataset.filter);
+      });
+
+      render("all");
+    })();
+  </script>
+</body>
+</html>
